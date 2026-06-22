@@ -1,4 +1,25 @@
+# Python
 __pycache__/
-*.pyc
-.claude/
+*.py[cod]
+*.egg-info/
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Excel temporários (locks de quando o arquivo está aberto)
 ~$*
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# Sistema
+.DS_Store
+Thumbs.db
